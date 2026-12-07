@@ -6,7 +6,7 @@
 (() => {
   'use strict';
   const SITE = 'chocolate-sarayi';                       // nome deste site (aparece no painel)
-  const ENDPOINT = 'https://SEU-WORKER.workers.dev/collect'; // endereço do Worker (ver LEIA-ME)
+  const ENDPOINT = 'https://painel-visitas.sarayi.workers.dev/collect'; // endereço do Worker (ver LEIA-ME)
 
   const debug = document.currentScript && document.currentScript.hasAttribute('data-debug');
   const host = location.hostname;

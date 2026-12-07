@@ -5,7 +5,7 @@ compatibility_date = "2025-01-01"
 [[d1_databases]]
 binding = "DB"
 database_name = "painel-visitas"
-database_id = "COLE-AQUI-O-ID-DA-BASE-DE-DADOS"
+database_id = "cbf60d62-143a-417c-ac14-0ee87a7e3040"
 
 [triggers]
 crons = ["0 3 * * *"]
